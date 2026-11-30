@@ -1,4 +1,4 @@
-# PetShop-Java — Sistema de Pet Shop
+# Java — Sistema de Pet Shop
 
 Projeto desenvolvido durante a disciplina de **Linguagem de Programação II**.
 O sistema simula o atendimento de um Pet Shop, permitindo o cadastro de clientes e seus animais, além de um sistema de serviços.
